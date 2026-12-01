@@ -2,7 +2,7 @@
 
 **Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators**
 
-Project website: https://supervise-intervene-improve.github.io/supervise-intervene-improve-webpage/
+Project website: https://supervise-intervene-improve.github.io/
 
 ---
 
